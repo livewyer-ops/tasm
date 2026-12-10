@@ -17,7 +17,7 @@ strip = true
 [workspace.dependencies]
 axum = { version = "=0.8.9", default-features = false, features = ["json", "matched-path"] }
 futures-util = "=0.3.34"
-ipnet = "=2.12.2"
+ipnet = "=2.12.3"
 js-sys = "=0.3.81"
 percent-encoding = "=2.3.2"
 send_wrapper = { version = "=0.6.0", features = ["futures"] }
